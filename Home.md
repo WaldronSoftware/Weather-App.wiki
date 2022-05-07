@@ -1,4 +1,4 @@
-# Welcome to the EireCast wiki!
+# EireCast
 
 ## Weather Conditions Application Using:
 
